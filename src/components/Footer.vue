@@ -6,7 +6,7 @@
         <div class="container">
             <div class="row g-4">
                 <div class="col-12 col-md-6">
-                    <h3 class="mb-3">Wake Up Coffee ☕</h3>
+                    <h3 class="mb-3">Wake Up Coffee</h3>
                     <p>Tu rincón favorito para disfrutar de un buen café.</p>
                     <h5 class="mt-4">Contacto</h5>
                     <p><strong>Dirección:</strong><br>Carrer Sant Francesc, 15<br>03801 Alcoi (Alacant)</p>
