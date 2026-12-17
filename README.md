@@ -1,68 +1,49 @@
 # Wake Up Coffee
 
 ## Descripción
-Wake Up Coffee es una página web desarrollada con Vue 3 y Bootstrap que representa la página principal de una cafetería ficticia situada en Alcoi (Alacant).
-El objetivo del proyecto es mostrar los productos de la cafetería, sus horarios de apertura y sus datos de contacto mediante una interfaz visual, sencilla y adaptable a diferentes dispositivos.
+He realizado la página web de una cafetería de barrio utilizando Vue 3, Vite y Bootstrap. El objetivo es mostrar la carta de productos, los horarios y la información de contacto de la cafetería.
 
-## Tecnologías utilizadas
+## Tecnologías
 - Vue 3
-- JavaScript
 - Vite
+- JavaScript
 - Bootstrap 5
-- HTML5
-- CSS3
 
-## Instalación y ejecución
-Para ejecutar el proyecto en local, sigue estos pasos:
+## Componentes
+El proyecto está estructurado en varios componentes:
 
-1. Clonar o descargar el repositorio.
-2. Instalar las dependencias:
+- NavBar
+- Carrusel
+- Carta
+- Producto
+- Horario
+- Footer
 
-   ```bash
-   npm install
-   ```
+Los productos se muestran haciendo uso de un array y la directiva `v-for`. Además, se utiliza el paso de datos mediante props para mostrar la información de cada producto en el componente `Producto`.
 
-3. Iniciar el servidor de desarrollo:
+## Diseño responsive
+La web se adapta a móviles, tablets y ordenadores mediante el sistema de rejilla de Bootstrap, utilizando contenedores, filas y columnas con diferentes puntos de ruptura.
 
-   ```bash
-   npm run dev
-   ```
-
-4. Abrir en el navegador la dirección que aparece en la terminal.
-
-## Estructura del proyecto
-```text
-src/
-├── components/
-│   ├── NavBar.vue
-│   ├── Carrusel.vue
-│   ├── Carta.vue
-│   ├── Producto.vue
-│   ├── Horario.vue
-│   └── PieDePagina.vue
-├── data/
-│   └── productos.js
-├── App.vue
-└── main.js
-```
-
-## Componentes principales
-- **NavBar.vue:** barra de navegación con enlaces a las diferentes secciones.
-- **Carrusel.vue:** carrusel de imágenes de la cafetería.
-- **Carta.vue:** muestra los productos de la cafetería mediante un recorrido con `v-for`.
-- **Producto.vue:** tarjeta individual de cada producto, utilizando props y directivas `v-if` para mostrar etiquetas.
-- **Horario.vue:** tabla con los días y horarios de apertura.
-- **PieDePagina.vue:** información de contacto, dirección y mapa de ubicación.
-- **productos.js:** array de objetos con la información de los productos.
+La carta muestra un producto por fila en móviles, dos en tablets y tres en ordenadores.
 
 ## Funcionalidades
-- Diseño adaptable a móviles, tablets y ordenadores.
-- Navegación entre las distintas secciones.
-- Carrusel de imágenes.
-- Productos generados dinámicamente mediante `v-for`.
-- Etiquetas condicionales con `v-if`.
-- Tabla de horarios con Bootstrap.
-- Mapa integrado de Google Maps.
+- Barra de navegación fija con el logo y enlaces a las diferentes secciones.
+- Carrusel de imágenes de la cafetería y sus productos.
+- Carta de productos generada dinámicamente.
+- Badges para destacar productos nuevos y veganos.
+- Tabla de horarios de apertura.
+- Sección de contacto con dirección y mapa.
+- Pestañas para separar los productos en Bebidas, Dulces y Salados.
+- Precios formateados en euros mediante `Intl.NumberFormat`.
 
-## Autor
-Proyecto realizado como práctica de desarrollo web con Vue 3 y Bootstrap.
+## Instalación
+Antes de clonar y ejecutar el proyecto es necesario tener Git y Node.js instalados en el equipo.
+
+Para ejecutar el proyecto hay que realizar estos pasos en una terminal:
+
+```bash
+git clone https://github.com/AxelTheFox/bs-v1-alvaromartinez
+cd bs-v1-alvaromartinez
+npm install
+npm run dev
+```
