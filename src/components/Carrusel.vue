@@ -25,7 +25,6 @@ import hero3 from '../assets/hero-3.webp'
     </div>
 </template>
 
-
 <style scoped>
 .carousel-item img { width: 100%; height: 550px; object-fit: cover; object-position: center; }
 .carousel-item { transition: transform 0.8s ease-in-out; }
