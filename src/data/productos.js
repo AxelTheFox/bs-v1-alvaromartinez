@@ -5,7 +5,8 @@ export const productos = [
         precio: 1.80,
         imagen: '/images/cafelate.jpg',
         nuevo: false,
-        vegano: false
+        vegano: false,
+        categoria: 'bebidas'
     },
     {
         nombre: 'Tostada de Aguacate',
@@ -13,7 +14,8 @@ export const productos = [
         precio: 2.75,
         imagen: '/images/tostada.jpg',
         nuevo: true,
-        vegano: true
+        vegano: true,
+        categoria: 'salados'
     },
     {
         nombre: 'Capuccino',
@@ -21,7 +23,8 @@ export const productos = [
         precio: 2.50,
         imagen: '/images/capuchino.webp',
         nuevo: false,
-        vegano: false
+        vegano: false,
+        categoria: 'bebidas'
     },
     {
         nombre: 'Brownie Vegano',
@@ -29,7 +32,8 @@ export const productos = [
         precio: 3.20,
         imagen: '/images/brownie.webp',
         nuevo: true,
-        vegano: true
+        vegano: true,
+        categoria: 'dulces'
     },
     {
         nombre: 'Croissant',
@@ -37,7 +41,8 @@ export const productos = [
         precio: 2.30,
         imagen: '/images/croasan.jpg',
         nuevo: false,
-        vegano: false
+        vegano: false,
+        categoria: 'dulces'
     },
     {
         nombre: 'Matcha Latte',
@@ -45,6 +50,7 @@ export const productos = [
         precio: 2.75,
         imagen: '/images/matchalate.webp',
         nuevo: false,
-        vegano: true
+        vegano: true,
+        categoria: 'bebidas'
     }
 ]
