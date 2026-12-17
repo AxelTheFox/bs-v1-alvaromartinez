@@ -13,31 +13,19 @@ const productosFiltrados = computed(() => {
 <template>
     <section id="carta" class="container py-5">
         <h2 class="text-center mb-4">Nuestra carta</h2>
-
         <ul class="nav nav-tabs justify-content-center mb-4">
             <li class="nav-item">
-                <button class="nav-link" :class="{ active: categoriaActiva === 'bebidas' }"
-                    @click="categoriaActiva = 'bebidas'">
-                    Bebidas
-                </button>
+                <button class="nav-link" :class="{ active: categoriaActiva === 'bebidas' }" @click="categoriaActiva = 'bebidas'">Bebidas</button>
             </li>
             <li class="nav-item">
-                <button class="nav-link" :class="{ active: categoriaActiva === 'dulces' }"
-                    @click="categoriaActiva = 'dulces'">
-                    Dulces
-                </button>
+                <button class="nav-link" :class="{ active: categoriaActiva === 'dulces' }" @click="categoriaActiva = 'dulces'">Dulces</button>
             </li>
             <li class="nav-item">
-                <button class="nav-link" :class="{ active: categoriaActiva === 'salados' }"
-                    @click="categoriaActiva = 'salados'">
-                    Salados
-                </button>
+                <button class="nav-link" :class="{ active: categoriaActiva === 'salados' }" @click="categoriaActiva = 'salados'">Salados</button>
             </li>
         </ul>
-
         <div class="row g-4">
-            <div v-for="producto in productosFiltrados" :key="producto.nombre"
-                class="col-12 col-md-6 col-lg-4">
+            <div v-for="producto in productosFiltrados" :key="producto.nombre" class="col-12 col-md-6 col-lg-4">
                 <Producto :producto="producto" />
             </div>
         </div>
